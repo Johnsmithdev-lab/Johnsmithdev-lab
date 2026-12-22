@@ -1,39 +1,54 @@
-<!-- Universe.AI / Johnsmithdev-lab — premium GitHub profile README -->
+<!-- Johnsmithdev-lab | AI-HUB-COMMAND-CENTER flagship profile -->
 <div align="center">
 
-<img src="banner.png_k8cnekk8cnekk8cn.png" alt="Johnsmithdev Lab — AI, Automation & Future Systems" width="100%">
+<img src="banner.png_k8cnekk8cnekk8cn.png" alt="Johnsmithdev Lab banner" width="100%">
 
-# JOHN SMITHDEV · AI BUILDER & DIGITAL FOUNDER
+# ⚡ JOHNSMITHDEV LAB
 
-### Building intelligent systems. Automating the impossible. Designing what comes next.
+### AI BUILDER · AUTOMATION · DIGITAL INNOVATION
+
+**Building the future with AI — Creator of AI-HUB-COMMAND-CENTER**
 
 <p>
-  <a href="https://github.com/Johnsmithdev-lab"><img src="https://img.shields.io/badge/GitHub-Explore%20My%20Lab-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing"><img src="https://img.shields.io/badge/Universe.AI-Portfolio%20Project-C9A227?style=for-the-badge&logo=ai&logoColor=black" alt="Universe AI"></a>
+  <a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center"><img src="https://img.shields.io/badge/🚀_FLAGSHIP-AI--HUB--COMMAND--CENTER-C9A227?style=for-the-badge&labelColor=10131C" alt="Flagship AI Hub Command Center"></a>
+  <a href="https://github.com/Johnsmithdev-lab?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-00C8FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
 </p>
 
-<p><b>INDEPENDENT BUILDER</b> &nbsp;·&nbsp; <b>AI & AUTOMATION</b> &nbsp;·&nbsp; <b>PRODUCT VISION</b></p>
+**INNOVATE · AUTOMATE · EMPOWER**
 
 </div>
 
 ---
 
-## ◈ THE MISSION
+## 👑 THE VISION
 
-I explore the intersection of **Artificial Intelligence, software engineering, and automation**—turning ambitious ideas into useful digital products, intelligent workflows, and tools that help people do more.
+Creating intelligent digital tools and AI-powered experiences that bring ideas to life. My focus is on practical innovation, automation, modern software, and building toward a smarter digital future.
 
-My focus is not just writing code. It is building systems with purpose: practical, scalable, thoughtful, and designed for what comes next.
+## 🚀 FLAGSHIP PROJECT
 
-## ◈ WHAT I'M BUILDING
+<div align="center">
 
-| Initiative | Vision |
-| --- | --- |
-| **Universe.AI** | An evolving AI portfolio and digital innovation hub |
-| **AI & Automation Tools** | Practical software, smart workflows, and agent-powered experiences |
-| **Language & Accessibility** | Translation, text-to-speech, and multilingual utility concepts |
-| **AI Resource Hub** | A curated gateway to useful AI tools, knowledge, and technology |
+<a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Johnsmithdev-lab&repo=ai-hub-command-center&theme=tokyonight&hide_border=true" alt="AI Hub Command Center repository">
+</a>
 
-## ◈ TECHNOLOGY & TOOLKIT
+### **AI-HUB-COMMAND-CENTER**
+
+**My main project and central AI innovation hub.**
+
+[⚡ OPEN THE FLAGSHIP PROJECT](https://github.com/Johnsmithdev-lab/ai-hub-command-center)
+
+</div>
+
+## 🧠 AREAS OF EXPLORATION
+
+- Artificial Intelligence & LLM-powered applications
+- AI tools, intelligent workflows, and automation
+- Software engineering & API integrations
+- Modern web interfaces and digital product concepts
+- Multilingual technology, productivity, and AI resources
+
+## 🛠️ TECHNOLOGY TOOLKIT
 
 <div align="center">
 
@@ -41,53 +56,42 @@ My focus is not just writing code. It is building systems with purpose: practica
 
 </div>
 
-| Focus | Technologies & Interests |
+| Domain | Technologies & Interests |
 | --- | --- |
-| **AI & Intelligence** | LLM integrations, Gemini API, AI-assisted workflows |
-| **Backend & Logic** | Python, Node.js, FastAPI, API design |
-| **Frontend & UX** | React, HTML, CSS, responsive interfaces |
-| **Automation** | Workflow design, tool integration, agent concepts |
-| **Product Design** | High-contrast UI, midnight themes, gold accents, usability |
+| AI & Intelligence | LLM integrations, Gemini API, AI-assisted workflows |
+| Backend & Logic | Python, Node.js, FastAPI, API design |
+| Frontend & UX | React, HTML, CSS, responsive interfaces |
+| Automation | Smart workflows, tool integrations, agent concepts |
+| Product Design | Futuristic interfaces, high contrast, midnight & gold aesthetics |
 
-## ◈ FEATURED PROJECTS
+## 🌐 OTHER PROJECTS & EXPLORATIONS
 
-<div align="center">
+- **Universe.AI** — Portfolio and AI tools showcase
+- **AI Resource Hub** — Exploring useful AI resources and utilities
+- **Language & Accessibility** — Translation and text-to-speech concepts
+- **Productivity AI** — AI-assisted tools and workflow ideas
 
-<a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Johnsmithdev-lab&repo=Universe.ai.testing&theme=tokyonight&hide_border=true" alt="Universe AI repository">
-</a>
-
-</div>
-
-- **Universe.AI — Portfolio & AI Tools:** A showcase for AI experiments, digital projects, and future-facing ideas.
-- **Office AI Ultra Suite:** Concept for productivity-focused AI utilities and workflow assistance.
-- **Multi-Language TTS & Translate:** Concept exploring voice, translation, and multilingual communication.
-- **AI Resource Hub:** A collection point for discovering useful AI resources.
-
-## ◈ GITHUB ACTIVITY
+## 📊 GITHUB ACTIVITY
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Johnsmithdev-lab&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub profile stats" height="165">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnsmithdev-lab&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165">
 
-<img src="https://streak-stats.demolab.com?user=Johnsmithdev-lab&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+<img src="https://streak-stats.demolab.com?user=Johnsmithdev-lab&theme=tokyonight&hide_border=true" alt="GitHub streak">
 
 </div>
 
-## ◈ CONNECT & EXPLORE
+---
 
 <div align="center">
 
-**Ideas become real when you build them.**
+### ✨ IDEAS INTO INTELLIGENT SYSTEMS
 
-[Explore my repositories →](https://github.com/Johnsmithdev-lab?tab=repositories)  
-[Visit Universe.AI →](https://johnsmithdev-lab.github.io/Universe.ai.testing/)
+**Turning complex code into future success.**
 
-<sub>Independent experiments · Continuous learning · Building toward the future</sub>
+[Explore all repositories →](https://github.com/Johnsmithdev-lab?tab=repositories)
 
-<br>
-
-**“Turning complex code into future success.”**
+<sub>Independent builder · Continuous learning · Future-focused innovation</sub>
 
 </div>
