@@ -1,20 +1,21 @@
-<!-- Johnsmithdev-lab | AI-HUB-COMMAND-CENTER flagship profile -->
+<!-- Johnsmithdev-lab | Elite AI Creator Profile | Dual flagship projects -->
 <div align="center">
 
 <img src="banner.png_k8cnekk8cnekk8cn.png" alt="Johnsmithdev Lab banner" width="100%">
 
 # ⚡ JOHNSMITHDEV LAB
 
-### AI BUILDER · AUTOMATION · DIGITAL INNOVATION
+### AI BUILDER · INTELLIGENT SYSTEMS · AUTOMATION · DIGITAL INNOVATION
 
-**Building the future with AI — Creator of AI-HUB-COMMAND-CENTER**
+**Building next-generation AI experiences, tools & automation systems.**
 
 <p>
-  <a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center"><img src="https://img.shields.io/badge/🚀_FLAGSHIP-AI--HUB--COMMAND--CENTER-C9A227?style=for-the-badge&labelColor=10131C" alt="Flagship AI Hub Command Center"></a>
+  <a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center"><img src="https://img.shields.io/badge/⚡_FLAGSHIP-AI--HUB--COMMAND--CENTER-C9A227?style=for-the-badge&labelColor=10131C" alt="AI Hub Command Center"></a>
+  <a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing"><img src="https://img.shields.io/badge/🌌_AI_ECOSYSTEM-Universe.AI-7C4DFF?style=for-the-badge&labelColor=10131C" alt="Universe AI"></a>
   <a href="https://github.com/Johnsmithdev-lab?tab=repositories"><img src="https://img.shields.io/badge/Explore-My%20Repositories-00C8FF?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"></a>
 </p>
 
-**INNOVATE · AUTOMATE · EMPOWER**
+**INNOVATE · INTELLIGENCE · AUTOMATE · EMPOWER**
 
 </div>
 
@@ -22,9 +23,9 @@
 
 ## 👑 THE VISION
 
-Creating intelligent digital tools and AI-powered experiences that bring ideas to life. My focus is on practical innovation, automation, modern software, and building toward a smarter digital future.
+I build AI-powered tools, intelligent digital experiences, and automation concepts designed to turn bold ideas into practical technology. My journey is focused on innovation, continuous learning, and creating a smarter digital future.
 
-## 🚀 FLAGSHIP PROJECT
+## 🚀 MY FLAGSHIP PROJECTS
 
 <div align="center">
 
@@ -34,9 +35,19 @@ Creating intelligent digital tools and AI-powered experiences that bring ideas t
 
 ### **AI-HUB-COMMAND-CENTER**
 
-**My main project and central AI innovation hub.**
+**My central AI tools, intelligence, and automation hub.**
 
-[⚡ OPEN THE FLAGSHIP PROJECT](https://github.com/Johnsmithdev-lab/ai-hub-command-center)
+[⚡ EXPLORE AI-HUB-COMMAND-CENTER](https://github.com/Johnsmithdev-lab/ai-hub-command-center)
+
+<a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Johnsmithdev-lab&repo=Universe.ai.testing&theme=tokyonight&hide_border=true" alt="Universe AI repository">
+</a>
+
+### **UNIVERSE.AI**
+
+**My AI innovation portfolio, ecosystem, and digital showcase.**
+
+[🌌 EXPLORE UNIVERSE.AI](https://github.com/Johnsmithdev-lab/Universe.ai.testing)
 
 </div>
 
@@ -44,7 +55,7 @@ Creating intelligent digital tools and AI-powered experiences that bring ideas t
 
 - Artificial Intelligence & LLM-powered applications
 - AI tools, intelligent workflows, and automation
-- Software engineering & API integrations
+- Software engineering, APIs, and integrations
 - Modern web interfaces and digital product concepts
 - Multilingual technology, productivity, and AI resources
 
@@ -58,18 +69,15 @@ Creating intelligent digital tools and AI-powered experiences that bring ideas t
 
 | Domain | Technologies & Interests |
 | --- | --- |
-| AI & Intelligence | LLM integrations, Gemini API, AI-assisted workflows |
+| AI & Intelligence | LLM integrations, AI-assisted workflows, intelligent tools |
 | Backend & Logic | Python, Node.js, FastAPI, API design |
 | Frontend & UX | React, HTML, CSS, responsive interfaces |
 | Automation | Smart workflows, tool integrations, agent concepts |
-| Product Design | Futuristic interfaces, high contrast, midnight & gold aesthetics |
+| Product Design | Futuristic interfaces, midnight-black & gold visual identity |
 
-## 🌐 OTHER PROJECTS & EXPLORATIONS
+## 🌐 MORE IN THE AI ECOSYSTEM
 
-- **Universe.AI** — Portfolio and AI tools showcase
-- **AI Resource Hub** — Exploring useful AI resources and utilities
-- **Language & Accessibility** — Translation and text-to-speech concepts
-- **Productivity AI** — AI-assisted tools and workflow ideas
+Explore my repositories for AI resources, language and accessibility concepts, productivity tools, and ongoing experiments.
 
 ## 📊 GITHUB ACTIVITY
 
@@ -88,10 +96,10 @@ Creating intelligent digital tools and AI-powered experiences that bring ideas t
 
 ### ✨ IDEAS INTO INTELLIGENT SYSTEMS
 
-**Turning complex code into future success.**
+**Building AI. Shaping what's next.**
 
 [Explore all repositories →](https://github.com/Johnsmithdev-lab?tab=repositories)
 
-<sub>Independent builder · Continuous learning · Future-focused innovation</sub>
+<sub>Independent AI builder · Continuous learning · Future-focused innovation</sub>
 
 </div>
