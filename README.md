@@ -29,9 +29,9 @@ I build AI-powered tools, intelligent digital experiences, and automation concep
 
 <div align="center">
 
-<a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Johnsmithdev-lab&repo=ai-hub-command-center&theme=tokyonight&hide_border=true" alt="AI Hub Command Center repository">
-</a>
+<a href="https://github.com/Johnsmithdev-lab/ai-hub-command-center"><img src="https://img.shields.io/badge/⚡_FLAGSHIP-AI--HUB--COMMAND--CENTER-C9A227?style=for-the-badge&labelColor=10131C" alt="AI Hub Command Center"></a>
+
+> 🔒 This flagship repository is private, so external repository-card widgets may not be able to display its details. Use the project link above to open it with your GitHub access.
 
 ### **AI-HUB-COMMAND-CENTER**
 
@@ -39,9 +39,7 @@ I build AI-powered tools, intelligent digital experiences, and automation concep
 
 [⚡ EXPLORE AI-HUB-COMMAND-CENTER](https://github.com/Johnsmithdev-lab/ai-hub-command-center)
 
-<a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Johnsmithdev-lab&repo=Universe.ai.testing&theme=tokyonight&hide_border=true" alt="Universe AI repository">
-</a>
+<a href="https://github.com/Johnsmithdev-lab/Universe.ai.testing"><img src="https://img.shields.io/badge/🌌_AI_ECOSYSTEM-Universe.AI-7C4DFF?style=for-the-badge&labelColor=10131C" alt="Universe AI"></a>
 
 ### **UNIVERSE.AI**
 
